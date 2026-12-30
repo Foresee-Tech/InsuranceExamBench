@@ -1,0 +1,84 @@
+model_id,name,lab,released,correct,questions,percent,invalid,strict_correct,allow_period_correct,api,release_source,prior_correct
+google/gemini-2.5-pro,Gemini 2.5 Pro,Google,2025-06-17,150,150,100.0,0,150,150,vercel + vertex,https://blog.google/products-and-platforms/products/gemini/gemini-2-5-model-family-expands/,150
+openai/gpt-5,GPT-5,OpenAI,2025-08-07,150,150,100.0,0,150,150,openrouter,https://openai.com/index/introducing-gpt-5-for-developers/,150
+gemini-3.1-pro-preview,Gemini 3.1 Pro Preview,Google,2026-02-19,150,150,100.0,0,150,150,vertex,https://ai.google.dev/gemini-api/docs/changelog,150
+gpt-5.5-2026-04-23,GPT-5.5,OpenAI,2026-04-23,150,150,100.0,0,150,150,openai,https://developers.openai.com/api/docs/changelog,150
+gemini-3.5-flash,Gemini 3.5 Flash,Google,2026-05-19,150,150,100.0,0,150,150,vertex,https://ai.google.dev/gemini-api/docs/changelog,150
+gemini-3.7-flash,Gemini 3.7 Flash,Google,2026-08-13,150,150,100.0,0,150,150,vertex,https://ai.google.dev/gemini-api/docs/changelog,150
+gemini-3.8-flash,Gemini 3.8 Flash,Google,2026-09-02,150,150,100.0,0,150,150,vertex,https://ai.google.dev/gemini-api/docs/changelog,150
+gpt-6-sol,GPT-6 Sol,OpenAI,2026-09-22,150,150,100.0,0,150,150,openai,https://developers.openai.com/api/docs/changelog,150
+claude-opus-5-5,Opus 5.5,Anthropic,2026-09-22,150,150,100.0,0,150,150,anthropic,https://platform.claude.com/docs/en/release-notes/overview,150
+gpt-6.1-terra,GPT-6.1 Terra,OpenAI,2026-10-26,150,150,100.0,0,150,150,openai,https://developers.openai.com/api/docs/changelog,150
+claude-fable-5-2,Fable 5.2,Anthropic,2026-11-09,150,150,100.0,0,150,150,anthropic,https://platform.claude.com/docs/en/release-notes/overview,150
+gemini-helium,Gemini Helium,Google,2026-12-18,150,150,100.0,0,150,150,vertex,https://ai.google.dev/gemini-api/docs/changelog,150
+claude-opus-5-6,Opus 5.6,Anthropic,2026-12-21,150,150,100.0,0,150,150,anthropic,https://platform.claude.com/docs/en/release-notes/overview,150
+claude-sonnet-5-6,Sonnet 5.6,Anthropic,2026-12-21,150,150,100.0,0,150,150,anthropic,https://platform.claude.com/docs/en/release-notes/overview,150
+gemini-3-flash-preview,Gemini 3 Flash Preview,Google,2025-12-17,149,150,99.33,0,149,149,vertex,https://ai.google.dev/gemini-api/docs/changelog,149
+claude-fable-5,Fable 5,Anthropic,2026-06-09,149,150,99.33,0,149,149,anthropic,https://platform.claude.com/docs/en/release-notes/overview,149
+gpt-5.6-sol,GPT-5.6 Sol,OpenAI,2026-07-09,149,150,99.33,0,149,149,openai,https://developers.openai.com/api/docs/changelog,149
+claude-fable-5-1,Fable 5.1,Anthropic,2026-09-01,149,150,99.33,0,122,149,anthropic,https://platform.claude.com/docs/en/release-notes/overview,149
+gpt-6-astra,GPT-6 Astra,OpenAI,2026-09-03,149,150,99.33,0,149,149,openai,https://developers.openai.com/api/docs/changelog,149
+gpt-6.1-sol,GPT-6.1 Sol,OpenAI,2026-09-29,149,150,99.33,0,149,149,openai,https://developers.openai.com/api/docs/changelog,149
+gemini-4-argon,Gemini 4 Argon,Google,2026-10-13,149,150,99.33,0,149,149,vertex,https://ai.google.dev/gemini-api/docs/changelog,149
+gemini-4-carbon,Gemini 4 Carbon,Google,2026-11-10,149,150,99.33,1,149,149,vertex,https://ai.google.dev/gemini-api/docs/changelog,149
+gemini-4-hydrogen,Gemini 4 Hydrogen,Google,2026-11-12,149,150,99.33,1,149,149,vertex,https://ai.google.dev/gemini-api/docs/changelog,149
+gpt-6.2-astra,GPT-6.2 Astra,OpenAI,2026-11-17,149,150,99.33,0,149,149,openai,https://developers.openai.com/api/docs/changelog,149
+gpt-6.2-sol,GPT-6.2 Sol,OpenAI,2026-11-17,149,150,99.33,0,149,149,openai,https://developers.openai.com/api/docs/changelog,149
+gemini-4-neon,Gemini 4 Neon,Google,2026-11-18,149,150,99.33,1,149,149,vertex,https://ai.google.dev/gemini-api/docs/changelog,149
+gpt-6.3-astra,GPT-6.3 Astra,OpenAI,2026-12-11,149,150,99.33,0,149,149,openai,https://developers.openai.com/api/docs/changelog,149
+qwen/qwen4-max,Qwen 4 Max,Alibaba,2026-11-16,148,150,98.67,0,148,148,openrouter,https://qwen.ai/blog/qwen4-max,148
+meta/muse-spark-1.3,Muse Spark 1.3,Meta,2026-09-02,147,150,98.0,0,147,147,vertex,https://research.meta.ai/blog/introducing-muse-spark-1-3,147
+meta/muse-wonder-1.0,Muse Wonder,Meta,2026-10-12,147,150,98.0,0,147,147,vertex,https://about.fb.com/news/2026/10/introducing-muse-wonder-models/,147
+claude-opus-5,Opus 5,Anthropic,2026-07-24,146,150,97.33,0,146,146,anthropic,https://platform.claude.com/docs/en/release-notes/overview,146
+meta/muse-spark-1.2,Muse Spark 1.2,Meta,2026-08-05,146,150,97.33,0,146,146,openrouter,https://research.meta.ai/blog/introducing-muse-code-and-muse-spark-1-2,146
+meta/muse-spark-open,Muse Spark Open,Meta,2026-10-15,146,150,97.33,0,146,146,openrouter,https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B,146
+google/gemini-2.5-flash,Gemini 2.5 Flash,Google,2025-06-17,145,150,96.67,0,145,145,vercel + vertex,https://blog.google/products-and-platforms/products/gemini/gemini-2-5-model-family-expands/,145
+gpt-5.6-terra,GPT-5.6 Terra,OpenAI,2026-07-09,145,150,96.67,0,145,145,openai,https://developers.openai.com/api/docs/changelog,145
+meta/muse-spark-1.1,Muse Spark 1.1,Meta,2026-07-09,145,150,96.67,0,145,145,openrouter,https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/,145
+gpt-6-luna,GPT-6 Luna,OpenAI,2026-09-22,145,150,96.67,0,145,145,openai,https://developers.openai.com/api/docs/changelog,145
+claude-sonnet-5-5,Sonnet 5.5,Anthropic,2026-09-28,145,150,96.67,0,143,145,anthropic,https://platform.claude.com/docs/en/release-notes/overview,145
+qwen/qwen3.7-max,Qwen 3.7 Max,Alibaba,2026-05-20,144,150,96.0,1,144,144,openrouter,https://qwen.ai/blog?id=qwen3.7,144
+anthropic/claude-opus-4.1,Opus 4.1,Anthropic,2025-08-05,143,150,95.33,0,139,143,openrouter,https://www.anthropic.com/news/claude-opus-4-1,143
+claude-opus-4-7,Opus 4.7,Anthropic,2026-04-16,141,150,94.0,0,141,141,anthropic,https://platform.claude.com/docs/en/release-notes/overview,141
+claude-opus-4-8,Opus 4.8,Anthropic,2026-05-28,141,150,94.0,0,140,141,anthropic,https://platform.claude.com/docs/en/release-notes/overview,141
+claude-opus-4-6,Opus 4.6,Anthropic,2026-02-05,140,150,93.33,0,140,140,anthropic,https://platform.claude.com/docs/en/release-notes/overview,140
+gemini-3.1-flash-lite,Gemini 3.1 Flash-Lite,Google,2026-05-07,139,150,92.67,0,139,139,vertex,https://ai.google.dev/gemini-api/docs/changelog,139
+qwen/qwen3.5-397b-a17b,Qwen 3.5,Alibaba,2026-02-16,138,150,92.0,5,138,138,openrouter,https://github.com/QwenLM/Qwen3.8/blob/2ea10dc725823bf7c3e21ce8557cbe15245132ae/README.md#news,138
+gpt-5.6-luna,GPT-5.6 Luna,OpenAI,2026-07-09,138,150,92.0,0,138,138,openai,https://developers.openai.com/api/docs/changelog,138
+claude-opus-4-5-20251101,Opus 4.5,Anthropic,2025-11-24,137,150,91.33,0,137,137,anthropic,https://platform.claude.com/docs/en/release-notes/overview,137
+anthropic/claude-sonnet-4.5,Sonnet 4.5,Anthropic,2025-09-29,136,150,90.67,0,131,135,openrouter,https://www.anthropic.com/news/claude-sonnet-4-5,135
+claude-sonnet-5,Sonnet 5,Anthropic,2026-06-30,136,150,90.67,0,136,136,anthropic,https://platform.claude.com/docs/en/release-notes/overview,136
+claude-sonnet-4-6,Sonnet 4.6,Anthropic,2026-02-17,135,150,90.0,0,131,135,anthropic,https://platform.claude.com/docs/en/release-notes/overview,135
+claude-haiku-5-5,Haiku 5.5,Anthropic,2026-10-07,135,150,90.0,0,135,135,anthropic,https://platform.claude.com/docs/en/release-notes/overview,135
+gpt-5.4-2026-03-05,GPT-5.4,OpenAI,2026-03-05,133,150,88.67,0,133,133,openai,https://developers.openai.com/api/docs/changelog,133
+gemini-3.5-flash-lite,Gemini 3.5 Flash-Lite,Google,2026-07-21,133,150,88.67,0,132,133,vertex,https://ai.google.dev/gemini-api/docs/changelog,133
+qwen/qwen3.8-2.4t-a95b,Qwen 3.8,Alibaba,2026-08-12,132,150,88.0,13,132,132,openrouter,https://github.com/QwenLM/Qwen3.8/blob/2ea10dc725823bf7c3e21ce8557cbe15245132ae/README.md#news,132
+meta/muse-glimmer-30b,Muse Glimmer 30B,Meta,2026-08-10,131,150,87.33,0,131,131,openrouter,https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model,131
+meta/muse-ember-1.1,Muse Ember 1.1,Meta,2026-12-08,131,150,87.33,13,131,131,vertex,https://research.meta.ai/blog/muse-ember-1-1,131
+openai/gpt-4o-2024-05-13,GPT-4o (May),OpenAI,2024-05-13,130,150,86.67,0,130,130,openrouter,https://openai.com/index/hello-gpt-4o/,130
+gpt-4o-2024-11-20,GPT-4o (Nov),OpenAI,2024-11-20,130,150,86.67,0,130,130,openai,https://developers.openai.com/api/docs/changelog,130
+gpt-4o-2024-08-06,GPT-4o (Aug),OpenAI,2024-08-06,129,150,86.0,0,129,129,openai,https://developers.openai.com/api/docs/changelog,129
+meta/muse-ember-1.0,Muse Ember,Meta,2026-11-09,129,150,86.0,11,129,129,vertex,https://research.meta.ai/blog/muse-ember,129
+qwen/qwen3.6-35b-a3b,Qwen 3.6,Alibaba,2026-04-16,128,150,85.33,1,128,128,openrouter,https://github.com/QwenLM/Qwen3.8/blob/2ea10dc725823bf7c3e21ce8557cbe15245132ae/README.md#news,128
+openai/o3-mini,o3-mini,OpenAI,2025-01-31,126,150,84.0,0,126,126,vercel + azure,https://openai.com/index/openai-o3-mini/,126
+meta/muse-glimmer-1.5,Muse Glimmer 1.5,Meta,2026-12-18,126,150,84.0,2,126,126,openrouter,https://research.meta.ai/blog/muse-glimmer-1-5,126
+qwen/qwen3-next-80b-a3b-instruct,Qwen 3 Next,Alibaba,2025-09-11,125,150,83.33,0,125,125,openrouter,https://github.com/QwenLM/Qwen3.8/blob/2ea10dc725823bf7c3e21ce8557cbe15245132ae/README.md#news,125
+gpt-5.2-2025-12-11,GPT-5.2,OpenAI,2025-12-11,125,150,83.33,0,125,125,openai,https://developers.openai.com/api/docs/changelog,125
+meta-llama/llama-4-maverick,Llama 4 Maverick,Meta,2025-04-05,124,150,82.67,0,124,124,openrouter,https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct,124
+gpt-4.1-2025-04-14,GPT-4.1,OpenAI,2025-04-14,124,150,82.67,0,124,124,openai,https://developers.openai.com/api/docs/changelog,124
+gpt-5.1-2025-11-13,GPT-5.1,OpenAI,2025-11-13,124,150,82.67,1,122,122,openai,https://developers.openai.com/api/docs/changelog,122
+qwen/qwen3-235b-a22b-2507,Qwen 3 (Jul 2025),Alibaba,2025-07-21,123,150,82.0,0,123,123,openrouter,https://huggingface.co/Qwen/Qwen3-235B-A22B-Instruct-2507,123
+meta-llama/llama-3.1-70b-instruct,Llama 3.1 70B,Meta,2024-07-23,121,150,80.67,0,121,121,openrouter,https://huggingface.co/meta-llama/Llama-3.1-70B-Instruct,121
+claude-haiku-4-5-20251001,Haiku 4.5,Anthropic,2025-10-15,121,150,80.67,0,121,121,anthropic,https://platform.claude.com/docs/en/release-notes/overview,121
+qwen/qwen-2.5-72b-instruct,Qwen 2.5,Alibaba,2024-09-19,118,150,78.67,0,118,118,openrouter,https://qwenlm.github.io/blog/qwen2.5/,118
+meta-llama/llama-3.3-70b-instruct,Llama 3.3 70B,Meta,2024-12-06,118,150,78.67,0,118,118,openrouter,https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct,118
+qwen/qwen4-35b-a3b,Qwen 4,Alibaba,2026-12-04,118,150,78.67,9,118,118,openrouter,https://github.com/QwenLM/Qwen4/blob/a2d8b7b6ebc9500b13725877f2cefacae5e72e25/README.md#news,118
+gpt-4o-mini-2024-07-18,GPT-4o mini,OpenAI,2024-07-18,116,150,77.33,0,116,116,openai,https://developers.openai.com/api/docs/changelog,116
+gpt-4.1-mini-2025-04-14,GPT-4.1 mini,OpenAI,2025-04-14,115,150,76.67,0,115,115,openai,https://developers.openai.com/api/docs/changelog,115
+qwen/qwen3-32b,Qwen 3,Alibaba,2025-04-29,113,150,75.33,4,112,112,openrouter,https://qwenlm.github.io/blog/qwen3/,112
+gpt-5.4-mini-2026-03-17,GPT-5.4 mini,OpenAI,2026-03-17,112,150,74.67,0,112,112,openai,https://developers.openai.com/api/docs/changelog,112
+meta-llama/llama-4-scout,Llama 4 Scout,Meta,2025-04-05,110,150,73.33,0,103,109,openrouter,https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct,103
+google/gemini-2.5-flash-lite,Gemini 2.5 Flash-Lite,Google,2025-07-22,108,150,72.0,0,108,108,openrouter,https://developers.googleblog.com/en/gemini-25-flash-lite-is-now-stable-and-generally-available/,108
+gpt-5.4-nano-2026-03-17,GPT-5.4 nano,OpenAI,2026-03-17,98,150,65.33,0,98,98,openai,https://developers.openai.com/api/docs/changelog,98
+meta-llama/llama-3.1-8b-instruct,Llama 3.1 8B,Meta,2024-07-23,84,150,56.0,0,83,84,openrouter,https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct,83
+meta-llama/llama-3.2-3b-instruct,Llama 3.2 3B,Meta,2024-09-25,67,150,44.67,0,67,67,openrouter,https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct,67

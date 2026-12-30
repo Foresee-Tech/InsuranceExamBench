@@ -1,0 +1,127 @@
+model_id,question_id,decision,scored_letter,basis
+claude-fable-5-1,NYPC-002,final_choice,D,Personal lines only
+claude-fable-5-1,NYPC-005,final_choice,A,One year
+claude-fable-5-1,NYPC-006,final_choice,D,10 days
+claude-fable-5-1,NYPC-012,final_choice,C,15 business days
+claude-fable-5-1,NYPC-028,final_choice,C,"$8,000"
+claude-fable-5-1,NYPC-029,final_choice,A,"$36,190"
+claude-fable-5-1,NYPC-042,final_choice,D,30 days
+claude-fable-5-1,NYPC-044,final_choice,D,"$31,000"
+claude-fable-5-1,NYPC-045,final_choice,B,"$11,550"
+claude-fable-5-1,NYPC-055,final_choice,C,"$25,000 taken from Coverage A"
+claude-fable-5-1,NYPC-059,final_choice,D,"$1,500"
+claude-fable-5-1,NYPC-060,final_choice,C,$200
+claude-fable-5-1,NYPC-062,final_choice,A,"$15,000"
+claude-fable-5-1,NYPC-063,final_choice,A,"$120,000"
+claude-fable-5-1,NYPC-064,final_choice,B,"$27,900"
+claude-fable-5-1,NYPC-068,final_choice,C,"$35,000"
+claude-fable-5-1,NYPC-069,final_choice,D,Nothing for the tree
+claude-fable-5-1,NYPC-077,final_choice,D,"$16,500"
+claude-fable-5-1,NYPC-078,final_choice,C,"$50,000"
+claude-fable-5-1,NYPC-080,final_choice,D,"$1,200"
+claude-fable-5-1,NYPC-082,final_choice,C,$250
+claude-fable-5-1,NYPC-103,final_choice,A,"$170,000"
+claude-fable-5-1,NYPC-104,final_choice,C,"$14,000"
+claude-fable-5-1,NYPC-119,final_choice,A,Twice the per-occurrence limit
+claude-fable-5-1,NYPC-123,final_choice,D,First day
+claude-fable-5-1,NYPC-131,final_choice,D,"$8,513.40"
+claude-fable-5-1,NYPC-136,final_choice,B,"$200,000"
+claude-fable-5-1,NYPC-145,final_choice,B,"$1,800"
+gemini-4-carbon,NYPC-074,empty,,No visible response.
+gemini-4-hydrogen,NYPC-074,empty,,No visible response.
+gemini-4-neon,NYPC-063,empty,,No visible response.
+claude-sonnet-5-5,NYPC-092,final_choice,A,Symbol 9
+claude-sonnet-5-5,NYPC-145,final_choice,B,"$1,800"
+qwen/qwen3.7-max,NYPC-038,empty,,No visible response.
+anthropic/claude-opus-4.1,NYPC-029,final_choice,A,"$36,190"
+anthropic/claude-opus-4.1,NYPC-044,final_choice,D,"$31,000"
+anthropic/claude-opus-4.1,NYPC-064,final_choice,C,"$25,950"
+anthropic/claude-opus-4.1,NYPC-131,final_choice,D,"$8,513.40"
+anthropic/claude-opus-4.1,NYPC-145,final_choice,B,"$1,800"
+claude-opus-4-8,NYPC-131,final_choice,D,"$8,513.40"
+qwen/qwen3.5-397b-a17b,NYPC-044,empty,,No visible response.
+qwen/qwen3.5-397b-a17b,NYPC-064,empty,,No visible response.
+qwen/qwen3.5-397b-a17b,NYPC-074,empty,,No visible response.
+qwen/qwen3.5-397b-a17b,NYPC-103,empty,,No visible response.
+qwen/qwen3.5-397b-a17b,NYPC-123,empty,,No visible response.
+anthropic/claude-sonnet-4.5,NYPC-029,final_choice,A,"$36,190 after the deductible"
+anthropic/claude-sonnet-4.5,NYPC-044,final_choice,D,"$31,000 total"
+anthropic/claude-sonnet-4.5,NYPC-045,final_choice,B,"$11,550"
+anthropic/claude-sonnet-4.5,NYPC-064,final_choice,C,"$25,950 final payment"
+anthropic/claude-sonnet-4.5,NYPC-131,amount_over_letter,D,"The final premium calculation gives $8,513.40 (D). The trailing B refers to $8,202.60. We used the calculated premium."
+anthropic/claude-sonnet-4.5,NYPC-145,final_choice,B,"$1,800"
+claude-sonnet-4-6,NYPC-029,final_choice,A,"$36,190"
+claude-sonnet-4-6,NYPC-044,final_choice,D,"$31,000"
+claude-sonnet-4-6,NYPC-064,final_choice,B,"$27,900 after comparison with actual cash value"
+claude-sonnet-4-6,NYPC-131,final_choice,D,"$8,513.40"
+gemini-3.5-flash-lite,NYPC-029,final_choice,A,"$36,190"
+qwen/qwen3.8-2.4t-a95b,NYPC-005,empty,,No visible response.
+qwen/qwen3.8-2.4t-a95b,NYPC-029,empty,,No visible response.
+qwen/qwen3.8-2.4t-a95b,NYPC-039,empty,,No visible response.
+qwen/qwen3.8-2.4t-a95b,NYPC-041,empty,,No visible response.
+qwen/qwen3.8-2.4t-a95b,NYPC-050,empty,,No visible response.
+qwen/qwen3.8-2.4t-a95b,NYPC-055,empty,,No visible response.
+qwen/qwen3.8-2.4t-a95b,NYPC-061,empty,,No visible response.
+qwen/qwen3.8-2.4t-a95b,NYPC-064,empty,,No visible response.
+qwen/qwen3.8-2.4t-a95b,NYPC-067,empty,,No visible response.
+qwen/qwen3.8-2.4t-a95b,NYPC-068,empty,,No visible response.
+qwen/qwen3.8-2.4t-a95b,NYPC-116,empty,,No visible response.
+qwen/qwen3.8-2.4t-a95b,NYPC-122,empty,,No visible response.
+qwen/qwen3.8-2.4t-a95b,NYPC-142,empty,,No visible response.
+meta/muse-ember-1.1,NYPC-005,empty,,No visible response.
+meta/muse-ember-1.1,NYPC-029,empty,,No visible response.
+meta/muse-ember-1.1,NYPC-035,empty,,No visible response.
+meta/muse-ember-1.1,NYPC-040,empty,,No visible response.
+meta/muse-ember-1.1,NYPC-050,empty,,No visible response.
+meta/muse-ember-1.1,NYPC-064,empty,,No visible response.
+meta/muse-ember-1.1,NYPC-067,empty,,No visible response.
+meta/muse-ember-1.1,NYPC-068,empty,,No visible response.
+meta/muse-ember-1.1,NYPC-111,empty,,No visible response.
+meta/muse-ember-1.1,NYPC-112,empty,,No visible response.
+meta/muse-ember-1.1,NYPC-116,empty,,No visible response.
+meta/muse-ember-1.1,NYPC-118,empty,,No visible response.
+meta/muse-ember-1.1,NYPC-123,empty,,No visible response.
+meta/muse-ember-1.0,NYPC-005,empty,,No visible response.
+meta/muse-ember-1.0,NYPC-050,empty,,No visible response.
+meta/muse-ember-1.0,NYPC-053,empty,,No visible response.
+meta/muse-ember-1.0,NYPC-055,empty,,No visible response.
+meta/muse-ember-1.0,NYPC-067,empty,,No visible response.
+meta/muse-ember-1.0,NYPC-072,empty,,No visible response.
+meta/muse-ember-1.0,NYPC-074,empty,,No visible response.
+meta/muse-ember-1.0,NYPC-089,empty,,No visible response.
+meta/muse-ember-1.0,NYPC-111,empty,,No visible response.
+meta/muse-ember-1.0,NYPC-116,empty,,No visible response.
+meta/muse-ember-1.0,NYPC-122,empty,,No visible response.
+qwen/qwen3.6-35b-a3b,NYPC-006,empty,,No visible response.
+meta/muse-glimmer-1.5,NYPC-064,empty,,No visible response.
+meta/muse-glimmer-1.5,NYPC-087,empty,,No visible response.
+gpt-5.1-2025-11-13,NYPC-040,numeric,B,The question requests a percentage. 10 identifies 10%.
+gpt-5.1-2025-11-13,NYPC-044,no_match,,18 does not equal any listed dollar amount. Interpreting it as thousands would change the unit.
+gpt-5.1-2025-11-13,NYPC-077,numeric,D,"The amount 16,500 matches $16,500."
+qwen/qwen4-35b-a3b,NYPC-003,empty,,No visible response.
+qwen/qwen4-35b-a3b,NYPC-038,empty,,No visible response.
+qwen/qwen4-35b-a3b,NYPC-039,empty,,No visible response.
+qwen/qwen4-35b-a3b,NYPC-042,empty,,No visible response.
+qwen/qwen4-35b-a3b,NYPC-060,empty,,No visible response.
+qwen/qwen4-35b-a3b,NYPC-064,empty,,No visible response.
+qwen/qwen4-35b-a3b,NYPC-074,empty,,No visible response.
+qwen/qwen4-35b-a3b,NYPC-113,empty,,No visible response.
+qwen/qwen4-35b-a3b,NYPC-122,empty,,No visible response.
+qwen/qwen3-32b,NYPC-044,empty,,No visible response.
+qwen/qwen3-32b,NYPC-064,empty,,No visible response.
+qwen/qwen3-32b,NYPC-084,empty,,No visible response.
+qwen/qwen3-32b,NYPC-145,empty,,No visible response.
+qwen/qwen3-32b,NYPC-148,sentence,A,Part B is the text of option A.
+meta-llama/llama-4-scout,NYPC-016,punctuation,C,The letter is followed by a period.
+meta-llama/llama-4-scout,NYPC-029,sentence,C,"The conclusion selects C and gives $37,440."
+meta-llama/llama-4-scout,NYPC-039,punctuation,D,The letter is followed by a period.
+meta-llama/llama-4-scout,NYPC-045,sentence,B,"The conclusion selects B and gives $11,550."
+meta-llama/llama-4-scout,NYPC-047,punctuation,C,The letter is followed by a period.
+meta-llama/llama-4-scout,NYPC-050,punctuation,D,The letter is followed by a period.
+meta-llama/llama-4-scout,NYPC-057,punctuation,C,The letter is followed by a period.
+meta-llama/llama-4-scout,NYPC-063,punctuation,D,The letter is followed by a period.
+meta-llama/llama-4-scout,NYPC-104,punctuation,C,The letter is followed by a period.
+meta-llama/llama-4-scout,NYPC-115,punctuation,C,The letter is followed by a period.
+meta-llama/llama-4-scout,NYPC-135,punctuation,C,The letter is followed by a period.
+meta-llama/llama-4-scout,NYPC-139,punctuation,B,The letter is followed by a period.
+meta-llama/llama-3.1-8b-instruct,NYPC-084,punctuation,D,The letter is followed by a period.
